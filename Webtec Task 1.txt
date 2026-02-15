@@ -1,0 +1,53 @@
+<DOCTYPE html>
+
+    <html>
+    <head>
+        <title>University Admission Form</title>
+    </head>
+    <body>
+
+        <h2>American International University Bangladesh Admission Form</h2>
+        <form>
+        
+        <fieldset>
+        <legend>Personal Info</legend>
+        
+        Name: <input type="text"maxlength="50" required><br><br>
+        Email: <input type="email"required><br><br>
+        DOB: <input type="date"required><br><br>
+        Gender:
+        <input type="radio" name="g" required>Male
+        <input type="radio" name="g" required>female
+        <br><br>
+        </fieldset>
+        
+        <fieldset>
+        <legend>Academic Info</legend>
+        
+        GPA: <input type="text"required><br><br>
+        Department:
+       <select required>
+       <option value="">Select</option>
+       <option>CSE</option>
+       <option>EEE</option>
+       <option>BBA</option>
+       </select>
+       <br><br>
+        
+        
+        
+        Interest:
+      <input type="checkbox">Programming
+      <input type="checkbox">AI
+      <br><br>
+      
+      Upload File:
+      <input type="file" required>
+      </fieldset>
+        
+        <br>
+        <input type="submit">
+        <input type="reset">
+        </form>
+        </body>
+        </html>
